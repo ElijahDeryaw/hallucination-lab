@@ -69,10 +69,12 @@ What the world gave us. All of it is public domain or CC0, and each scan keeps a
 | `teapot` | [Teapot with Birds and Flowers](https://clevelandart.org/art/1964.250) | CC0 | porcelain birds | 2-pulls-the-night-over, three-cuttings |
 | `toile` | [The Four Continents](https://clevelandart.org/art/1929.6) | CC0 | whole continents in red line | 5-everybody-borrows-a-coat, 7-the-trees-pass-the-year-along |
 | `ursa` | [Astrology: constellations, the Great Bear. Coloured engraving.](https://wellcomecollection.org/works/hat2u5qz) | PDM | a bear made of stars | **never** |
+| `w_cezanne` | [Still Life with Milk Jug and Fruit](https://api.nga.gov/iiif/2142234c-6ff3-43c7-a026-91c90a0bb86c) · Paul Cezanne, c. 1900 | CC0 | a table that has never been level | 10-the-table-has-never-been-level |
 | `w_cornell` | [The Cornell Farm](https://api.nga.gov/iiif/230d8d65-5bec-485e-8db6-95ce06ad2812) · Edward Hicks, 1848 | CC0 | prize animals, big sky, order | counting-cows |
 | `w_equator` | [The Equatorial Jungle](https://api.nga.gov/iiif/c6518c61-98bb-4759-9042-b4bc2ec343ef) · Henri Rousseau, 1909 | CC0 | dense layered leaves, two hiding animals | 7-the-trees-pass-the-year-along, 8-grandmother-s-footsteps |
 | `w_farmhouse` | [Farmhouse in Mahantango Valley](https://api.nga.gov/iiif/b1ce4b8d-bb10-4989-a8a5-cc5c27e359b3) · American 19th Century, late 19th century | CC0 | striped hills, a small house | 7-the-trees-pass-the-year-along |
 | `w_greenroom2` | [Interior Scene](https://api.nga.gov/iiif/05a7ce07-b402-40cc-a0c3-a8c89606074a) · American 19th Century, c. 1840 | CC0 | a mother, a boy, a green wall | 6-be-not-afraid, one-flower |
+| `w_hooch` | [The Bedroom](https://api.nga.gov/iiif/b75ae2ae-7836-4a96-8863-9f2e1e4eea21) · Pieter de Hooch, 1658/1660 | CC0 | a door open on a door; morning on the tiles | **never** |
 | `w_ice` | [A Scene on the Ice](https://api.nga.gov/iiif/af3e7276-2f9f-47ab-92dd-4a79b4aa9178) · Hendrick Avercamp, c. 1625 | CC0 | a whole town on a sheet of nothing | 9-the-town-on-the-fishbowl |
 | `w_monkeys` | [Tropical Forest with Monkeys](https://api.nga.gov/iiif/95f1ff73-c4e9-45d4-ae3a-79837c4926d8) · Henri Rousseau, 1910 | CC0 | leaves in planes, water, watchers | 4-something-big-on-the-line |
 | `w_pantheon` | [Interior of the Pantheon, Rome](https://api.nga.gov/iiif/0584680b-b08b-4186-ab2f-56bd80e4524d) · Giovanni Paolo Panini, c. 1734 | CC0 | an immense round room | 3-the-roof-plays-with-the-cat |

@@ -42,7 +42,6 @@ A game needs a rule, somebody who wants something, and a reason it never ends. P
 
 ## Questions
 
-- Can a painting with nobody in it have somebody in it?
 - What does a painting do while the museum is shut?
 - Can the *frame edge* be the event?
 - Two paintings of the same subject, a century apart: can one be the other's memory?
@@ -59,6 +58,8 @@ A game needs a rule, somebody who wants something, and a reason it never ends. P
 - **Grandmother's footsteps**, in the jungle with two animals in it. A rule supplies its own ending, so games loop naturally. Keep looking for them.
 
 - **Depth**, under the skaters in *The Town on the Fishbowl*. The surprise was not the fish, it was that nobody minds. A crowd that doesn't notice is worth more than a crowd that points.
+
+- **A painting with nobody in it**, *The Table Has Never Been Level*. It can have somebody in it if one of the things wants to leave. The stillness round the event did more than the event.
 
 ## Where it seems to be worn out
 

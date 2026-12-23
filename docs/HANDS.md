@@ -61,6 +61,8 @@ Everything that does not change between poses belongs outside `frame`. Poses are
 
 **Bend perspective before you bend the fish.** If the correct view makes a thing unreadable, the correct view is wrong.
 
+**A ball has two sides.** To let one round thing become another, paint the first on the front and the second on the back and roll it an odd number of half turns. Turn the colour and keep the light and the outline still. When it is nearly home, stop patching the hole behind it and let the original show, or it gets a halo.
+
 **Turn a head** with a smooth push that is strongest in the middle of the face and nothing at its edge. Lift any leaves in front off first, and put them back after, or they turn too.
 
 **Loose irises.** Paint out the iris, slide it under traced lids, put the lids back on top. An eye that moves two pixels does more than an arm that moves two hundred.
@@ -79,7 +81,6 @@ Everything that does not change between poses belongs outside `frame`. Poses are
 - Pure seeded noise must be seeded per element and not per pose, or it boils.
 - A few pieces at once will exhaust memory. Render one at a time.
 - `lab make` sets the output folder, so scripts are run through it and not directly.
-
 - `lab peek work 0,20 x0 y0 x1 y1 1.5` shows chosen poses at full size. A study is too small to show a missing head.
 
 ## Finding things

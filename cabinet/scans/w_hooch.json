@@ -1,0 +1,16 @@
+{
+ "source": "nga",
+ "title": "The Bedroom",
+ "creator": "Pieter de Hooch",
+ "date": "1658/1660",
+ "license": "CC0",
+ "thumb": "https://api.nga.gov/iiif/b75ae2ae-7836-4a96-8863-9f2e1e4eea21/full/!600,600/0/default.jpg",
+ "full": "https://api.nga.gov/iiif/b75ae2ae-7836-4a96-8863-9f2e1e4eea21/full/!3600,3600/0/default.jpg",
+ "page": "https://api.nga.gov/iiif/b75ae2ae-7836-4a96-8863-9f2e1e4eea21",
+ "got": "https://api.nga.gov/iiif/b75ae2ae-7836-4a96-8863-9f2e1e4eea21/full/!3600,3600/0/default.jpg",
+ "size": [
+  3600,
+  3092
+ ],
+ "sha": "cf7c5198a69b75eaadb0"
+}
