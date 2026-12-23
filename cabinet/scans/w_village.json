@@ -1,0 +1,16 @@
+{
+ "source": "nga",
+ "title": "Twenty-two Houses and a Church",
+ "creator": "American 19th Century",
+ "date": "mid 19th century",
+ "license": "CC0",
+ "thumb": "https://api.nga.gov/iiif/f9d3790e-fa1e-4e99-9d65-613e887afd05/full/!600,600/0/default.jpg",
+ "full": "https://api.nga.gov/iiif/f9d3790e-fa1e-4e99-9d65-613e887afd05/full/!3600,3600/0/default.jpg",
+ "page": "https://api.nga.gov/iiif/f9d3790e-fa1e-4e99-9d65-613e887afd05",
+ "got": "https://api.nga.gov/iiif/f9d3790e-fa1e-4e99-9d65-613e887afd05/full/!3600,3600/0/default.jpg",
+ "size": [
+  3600,
+  2872
+ ],
+ "sha": "59fc50bf9dbb3dbead72"
+}

@@ -1,0 +1,16 @@
+{
+ "source": "nga",
+ "title": "Interior Scene",
+ "creator": "American 19th Century",
+ "date": "c. 1840",
+ "license": "CC0",
+ "thumb": "https://api.nga.gov/iiif/05a7ce07-b402-40cc-a0c3-a8c89606074a/full/!600,600/0/default.jpg",
+ "full": "https://api.nga.gov/iiif/05a7ce07-b402-40cc-a0c3-a8c89606074a/full/!3600,3600/0/default.jpg",
+ "page": "https://api.nga.gov/iiif/05a7ce07-b402-40cc-a0c3-a8c89606074a",
+ "got": "https://api.nga.gov/iiif/05a7ce07-b402-40cc-a0c3-a8c89606074a/full/!3600,3600/0/default.jpg",
+ "size": [
+  3014,
+  3600
+ ],
+ "sha": "31c8102a2d606a5e060d"
+}

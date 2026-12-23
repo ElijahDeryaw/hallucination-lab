@@ -1,0 +1,16 @@
+{
+ "source": "nga",
+ "title": "The Cornell Farm",
+ "creator": "Edward Hicks",
+ "date": "1848",
+ "license": "CC0",
+ "thumb": "https://api.nga.gov/iiif/230d8d65-5bec-485e-8db6-95ce06ad2812/full/!600,600/0/default.jpg",
+ "full": "https://api.nga.gov/iiif/230d8d65-5bec-485e-8db6-95ce06ad2812/full/!3600,3600/0/default.jpg",
+ "page": "https://api.nga.gov/iiif/230d8d65-5bec-485e-8db6-95ce06ad2812",
+ "got": "https://api.nga.gov/iiif/230d8d65-5bec-485e-8db6-95ce06ad2812/full/!3600,3600/0/default.jpg",
+ "size": [
+  3600,
+  2697
+ ],
+ "sha": "497f164c96141ac18be8"
+}

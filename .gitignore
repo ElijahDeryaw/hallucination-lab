@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+*.pyc
+.claude/settings.local.json
+Thumbs.db
+desktop.ini
+
+# throwaway: studies, grids, contact sheets, dumped poses
+scratch/
+
+# regrown by `python -m lab build`
+cabinet/scans/*.png
+cabinet/scans/*.part
+cabinet/cuts/
+pieces/*/loop.mp4
+table/*/loop.mp4
+shelf/*/loop.mp4
+# fetched the first time you run `python -m lab nga`
+cabinet/nga/
+
+# too heavy, and nobody needs it: see cabinet/README.md and the note on the first film
+cabinet/film/
+shelf/moon-essay-film/work/raw/*.png
+shelf/moon-essay-film/work/raw/*.jpg
+shelf/moon-essay-film/out/*.mp4

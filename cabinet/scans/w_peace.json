@@ -1,0 +1,16 @@
+{
+ "source": "nga",
+ "title": "Peaceable Kingdom",
+ "creator": "Edward Hicks",
+ "date": "c. 1834",
+ "license": "CC0",
+ "thumb": "https://api.nga.gov/iiif/d74e4c52-044a-48e7-a549-1f2d95d311b4/full/!600,600/0/default.jpg",
+ "full": "https://api.nga.gov/iiif/d74e4c52-044a-48e7-a549-1f2d95d311b4/full/!3600,3600/0/default.jpg",
+ "page": "https://api.nga.gov/iiif/d74e4c52-044a-48e7-a549-1f2d95d311b4",
+ "got": "https://api.nga.gov/iiif/d74e4c52-044a-48e7-a549-1f2d95d311b4/full/!3600,3600/0/default.jpg",
+ "size": [
+  3600,
+  3003
+ ],
+ "sha": "b838026a0237bad46ce0"
+}

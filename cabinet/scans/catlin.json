@@ -1,0 +1,16 @@
+{
+ "source": "nga",
+ "title": "Spearing by Moonlight - Chaco",
+ "creator": "George Catlin",
+ "date": "1854/1869",
+ "license": "CC0",
+ "thumb": "https://api.nga.gov/iiif/d32f10af-c491-45c2-97cf-594a9ec3552c/full/!600,600/0/default.jpg",
+ "full": "https://api.nga.gov/iiif/d32f10af-c491-45c2-97cf-594a9ec3552c/full/!3600,3600/0/default.jpg",
+ "page": "https://api.nga.gov/iiif/d32f10af-c491-45c2-97cf-594a9ec3552c",
+ "got": "https://api.nga.gov/iiif/d32f10af-c491-45c2-97cf-594a9ec3552c/full/!3600,3600/0/default.jpg",
+ "size": [
+  3600,
+  2816
+ ],
+ "sha": "c93679662565b4ec5b5d"
+}

@@ -1,0 +1,15 @@
+{
+ "source": "wellcome",
+ "title": "Astronomy: a star map of the night sky in the northern hemisphere, with the names of the constellations. Coloured engraving.",
+ "thumb": "https://iiif.wellcomecollection.org/image/V0025744/full/!500,500/0/default.jpg",
+ "full": "https://iiif.wellcomecollection.org/image/V0025744/full/!2000,2000/0/default.jpg",
+ "license": "PDM",
+ "page": "https://wellcomecollection.org/works/phqktgbw",
+ "credit": "Wellcome Collection",
+ "got": "https://iiif.wellcomecollection.org/image/V0025744/full/!2000,2000/0/default.jpg",
+ "size": [
+  1991,
+  2000
+ ],
+ "sha": "0e5b7b774f3f945b2c08"
+}

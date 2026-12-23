@@ -1,0 +1,16 @@
+{
+ "source": "nga",
+ "title": "Tropical Forest with Monkeys",
+ "creator": "Henri Rousseau",
+ "date": "1910",
+ "license": "CC0",
+ "thumb": "https://api.nga.gov/iiif/95f1ff73-c4e9-45d4-ae3a-79837c4926d8/full/!600,600/0/default.jpg",
+ "full": "https://api.nga.gov/iiif/95f1ff73-c4e9-45d4-ae3a-79837c4926d8/full/!3600,3600/0/default.jpg",
+ "page": "https://api.nga.gov/iiif/95f1ff73-c4e9-45d4-ae3a-79837c4926d8",
+ "got": "https://api.nga.gov/iiif/95f1ff73-c4e9-45d4-ae3a-79837c4926d8/full/!3600,3600/0/default.jpg",
+ "size": [
+  3600,
+  2876
+ ],
+ "sha": "1bad72ad7502245bfcba"
+}

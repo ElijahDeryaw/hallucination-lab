@@ -1,0 +1,15 @@
+{
+ "source": "wellcome",
+ "title": "Astronomy: the surface of the moon. Engraving.",
+ "thumb": "https://iiif.wellcomecollection.org/image/V0024724/full/!500,500/0/default.jpg",
+ "full": "https://iiif.wellcomecollection.org/image/V0024724/full/!2000,2000/0/default.jpg",
+ "license": "PDM",
+ "page": "https://wellcomecollection.org/works/eaf5rrag",
+ "credit": "Wellcome Collection",
+ "got": "https://iiif.wellcomecollection.org/image/V0024724/full/!2000,2000/0/default.jpg",
+ "size": [
+  1625,
+  2000
+ ],
+ "sha": "dafb1e1a665aa9262b20"
+}

@@ -1,0 +1,16 @@
+{
+ "source": "nga",
+ "title": "The Equatorial Jungle",
+ "creator": "Henri Rousseau",
+ "date": "1909",
+ "license": "CC0",
+ "thumb": "https://api.nga.gov/iiif/c6518c61-98bb-4759-9042-b4bc2ec343ef/full/!600,600/0/default.jpg",
+ "full": "https://api.nga.gov/iiif/c6518c61-98bb-4759-9042-b4bc2ec343ef/full/!3600,3600/0/default.jpg",
+ "page": "https://api.nga.gov/iiif/c6518c61-98bb-4759-9042-b4bc2ec343ef",
+ "got": "https://api.nga.gov/iiif/c6518c61-98bb-4759-9042-b4bc2ec343ef/full/!3600,3600/0/default.jpg",
+ "size": [
+  3305,
+  3600
+ ],
+ "sha": "5b5cedeffe22740a832a"
+}

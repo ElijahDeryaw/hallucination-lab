@@ -1,0 +1,7 @@
+{
+ "masters": [["cleveland","Odilon Redon",10],["cleveland","Hiroshige moon",10,"Print"],["cleveland","Vallotton",6],["cleveland","Henri Rousseau",4],["cleveland","Whistler nocturne",6],["cleveland","Albert Pinkham Ryder",6]],
+ "interiors": [["cleveland","interior room",18,"Painting"],["cleveland","parlor",8,"Painting"],["cleveland","chamber window",8,"Painting"]],
+ "portraits": [["cleveland","portrait of a woman",18,"Painting"],["cleveland","portrait of a man",12,"Painting"],["cleveland","sleeping",12,"Painting"],["cleveland","sleeping head",10]],
+ "moths": [["wellcome","moths lepidoptera coloured",12],["commons","Saturnia moth illustration plate",10],["commons","Seba butterfly plate",10],["commons","Maria Sibylla Merian metamorphosis",12]],
+ "fish": [["wellcome","fish coloured engraving",16],["commons","Bloch Ichthyologie fish",14],["commons","goldfish illustration 18th century",8]]
+}

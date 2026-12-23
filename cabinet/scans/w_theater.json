@@ -1,0 +1,16 @@
+{
+ "source": "nga",
+ "title": "French Theater",
+ "creator": "Honoré Daumier",
+ "date": "c. 1856",
+ "license": "CC0",
+ "thumb": "https://api.nga.gov/iiif/38656470-8149-4393-9993-2bb2711e395c/full/!600,600/0/default.jpg",
+ "full": "https://api.nga.gov/iiif/38656470-8149-4393-9993-2bb2711e395c/full/!3600,3600/0/default.jpg",
+ "page": "https://api.nga.gov/iiif/38656470-8149-4393-9993-2bb2711e395c",
+ "got": "https://api.nga.gov/iiif/38656470-8149-4393-9993-2bb2711e395c/full/!3600,3600/0/default.jpg",
+ "size": [
+  3600,
+  2631
+ ],
+ "sha": "3e3f1330db96c20947df"
+}

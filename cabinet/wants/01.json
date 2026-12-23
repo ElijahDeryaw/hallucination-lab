@@ -1,0 +1,8 @@
+{
+ "quilts": [["cleveland","quilt",18,"Textile"],["cleveland","embroidery flowers",12,"Textile"],["cleveland","printed cotton",12,"Textile"],["cleveland","velvet",8,"Textile"]],
+ "skies": [["cleveland","clouds",14,"Painting"],["cleveland","moonlight",10,"Painting"],["cleveland","night",10,"Painting"],["cleveland","twilight landscape",8,"Painting"]],
+ "interiors": [["cleveland","interior room",18,"Painting"],["cleveland","parlor",8,"Painting"],["cleveland","chamber window",8,"Painting"]],
+ "portraits": [["cleveland","portrait of a woman",18,"Painting"],["cleveland","portrait of a man",12,"Painting"],["cleveland","sleeping",12,"Painting"],["cleveland","sleeping head",10]],
+ "moths": [["wellcome","moths lepidoptera coloured",12],["commons","Saturnia moth illustration plate",10],["commons","Papilio butterfly plate Seba",10],["cleveland","butterfly",8]],
+ "fish": [["wellcome","fish coloured engraving",16],["commons","Bloch Ichthyologie fish plate",14],["commons","goldfish illustration plate",8]]
+}
