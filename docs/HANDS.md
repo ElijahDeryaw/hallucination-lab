@@ -47,6 +47,10 @@ Everything that does not change between poses belongs outside `frame`. Poses are
 
 **Make time out of the pattern.** Phase that travels through a pattern (rings outward, patch by patch, leaf by leaf) reads as intention. Everything changing at once reads as a filter.
 
+**Hand things along.** For a loop with no seam at all, give every element a next place and let each one move up by exactly one place per loop. Nothing returns, and nothing jumps. The start times can be anything. `pieces/7-the-trees-pass-the-year-along`.
+
+**Lay a painting bare by its own colours.** Red minus green takes the wood out of a tree. The sky behind it comes from the surrounding sky, blurred narrowly where there is plenty and very widely where there is none, with grain borrowed from a clean strip.
+
 **Loose irises.** Paint out the iris, slide it under traced lids, put the lids back on top. An eye that moves two pixels does more than an arm that moves two hundred.
 
 **Bring a stranger in.** Match black level first, then warmth, then sharpness. A sharp cut-out in a soft painting is a sticker. `tone(mult, black, white, gamma, sat)` does the first two.
@@ -66,6 +70,6 @@ Everything that does not change between poses belongs outside `frame`. Poses are
 
 ## Finding things
 
-`python -m lab nga "quilt|coverlet" 40` searches 64,000 images at the National Gallery of Art, offline after the first time. The *Index of American Design* is in there: thousands of loving watercolours of teapots, toys, quilts and weathervanes made in the 1930s. `python -m lab hunt cabinet/wants/01.json` asks Cleveland, Wellcome, Commons and others at once. Both write a numbered sheet to `scratch/hunt/`. Then `python -m lab fetch sheet:12=name`.
+`python -m lab nga quilts any 48 "quilt|coverlet"` searches 64,000 images at the National Gallery of Art, offline after the first time. The *Index of American Design* is in there: thousands of loving watercolours of teapots, toys, quilts and weathervanes made in the 1930s. `python -m lab hunt cabinet/wants/01.json` asks Cleveland, Wellcome, Commons and others at once. Both write a numbered sheet to `scratch/hunt/`. Then `python -m lab fetch sheet:12=name`.
 
 Good words are concrete nouns and old trades. "Dreamlike" finds nothing. "Ventriloquist", "tide table", "wax fruit", "endpaper" find everything.

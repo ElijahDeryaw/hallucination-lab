@@ -25,6 +25,7 @@ What good looks like here, and how we know. Most of this was learned by being to
 | "The art wasn't made to be framed in a zoom in." | everything inside | The painter already chose the frame. |
 | "You're losing your psychedelics and polish." | counting cows, the good part | They were jokes: things moving across a picture that did nothing. |
 | "Almost biblical angel energy... an intentional energy we had and are losing." | the roof, big on the line | Someone vast had arrived, and there was a reason. |
+| "There was some creative joy and appreciation I had for that one." | the roof | It plays. There is a rule in it, and somebody who wants something. |
 | "This is so cool." Then: "Don't hardstuck on angels. Deeply engrossing presence and grandeur works too." | be not afraid | The lesson is the size of the feeling, not the halo. |
 
 ## What has held up
@@ -32,6 +33,8 @@ What good looks like here, and how we know. Most of this was learned by being to
 **The painting hallucinates itself.** This is the big one. Don't add things to a painting. Change what the painting is already made of. Coats turn to wallpaper, a sky turns out to be a quilt, a coffered ceiling is an eyelid. The painter's light stays exactly where it was and only the matter under it is exchanged. That is why it looks like something that happened rather than something that was done.
 
 **There is a cause, and it is small.** A tug, a touch, a flower held out. Without one it is decoration. A tiny human act with an enormous consequence is most of what "intentional" means.
+
+**It can be a game.** *The Roof Plays with the Cat* gives a particular joy that the grander pieces don't, and it is because it has a rule you can work out: the light goes where the eye looks, and the cat wants the light. Two parties, one wanting something, the other enjoying being wanted. A transformation is something you watch. A game is something you join. Delight is not a lesser aim than awe, and that piece has both.
 
 **The picture attends.** If something immense is happening, the monkeys look up. If nobody in the picture has noticed, it is happening on top of the picture and not in it. (The opposite can be wonderful: everybody carries on with tea. But then *they* are the event, and it must be played completely straight.)
 

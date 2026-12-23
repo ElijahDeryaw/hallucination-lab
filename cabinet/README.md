@@ -22,7 +22,7 @@ What the world gave us. All of it is public domain or CC0, and each scan keeps a
 | `chalkhand` | [Study of Hands (recto)](https://clevelandart.org/art/1946.447.a) | CC0 | soft enormous hands | **never** |
 | `closedeyes` | [Closed Eyes](https://clevelandart.org/art/1927.306) | CC0 | the calmest face in the cabinet | counting-cows |
 | `combed` | [Book endpaper Caterpillars' Wonderful Transformation](https://www.rawpixel.com/image/16731413/image-background-texture-paper) | CC0 | feathered paper; water, plumage | three-cuttings |
-| `crazy` | [Crazy Quilt](https://clevelandart.org/art/2000.63) | CC0 | fields from the air; stitched ground | 5-everybody-borrows-a-coat, counting-cows, three-cuttings |
+| `crazy` | [Crazy Quilt](https://clevelandart.org/art/2000.63) | CC0 | fields from the air; stitched ground | 5-everybody-borrows-a-coat, 7-the-trees-pass-the-year-along, counting-cows, three-cuttings |
 | `cupboard` | [Cupboard of a Double Cabinet](https://clevelandart.org/art/1997.124.1) | CC0 | doors to open, brass, carved wood | three-cuttings |
 | `doctors` | [Five aged doctors crushed together in consultation. Coloured stipple engraving after L....](https://wellcomecollection.org/works/kggfe9ws) | PDM | alarmed old men | **never** |
 | `drawnhand` | [The hand: three figures, (left to right) bones, muscles, and surface anatomy. Colour li...](https://wellcomecollection.org/works/z3p6av79) | PDM | bones, muscle, skin | three-cuttings |
@@ -38,40 +38,40 @@ What the world gave us. All of it is public domain or CC0, and each scan keeps a
 | `grimaces` | [A group of grimacing men force one of their number to vomit in a bowl. Coloured lithogr...](https://wellcomecollection.org/works/zdqhrdqd) | PDM | heads mid-shout | **never** |
 | `ironing` | [Woman Ironing](https://clevelandart.org/art/2020.119) | CC0 | a small person at work | three-cuttings |
 | `lady` | [Portrait of a Woman](https://clevelandart.org/art/1942.48) | CC0 | composure | the-good-part, the-visitor |
-| `marigold` | [Marigold](https://clevelandart.org/art/1937.699) | CC0 | dense dark leaves | three-cuttings |
+| `marigold` | [Marigold](https://clevelandart.org/art/1937.699) | CC0 | dense dark leaves | 7-the-trees-pass-the-year-along, three-cuttings |
 | `moonprint` | [Astronomy: the surface of the moon. Engraving.](https://wellcomecollection.org/works/eaf5rrag) | PDM | the moon; gold leaf when toned. Worn out | 1-moon-comes-home, 4-something-big-on-the-line, 6-be-not-afraid, everything-inside |
 | `moonsea` | [Point Judith, Rhode Island](https://clevelandart.org/art/1970.161) | CC0 | flat calm sea at night | **never** |
-| `orange` | [Decorative Paper page 5 History](https://www.rawpixel.com/image/2356347/free-illustration-image-vintage-marble-abstract-design) | CC0 | warm lamp paper | 2-pulls-the-night-over, 5-everybody-borrows-a-coat, one-flower, three-cuttings |
+| `orange` | [Decorative Paper page 5 History](https://www.rawpixel.com/image/2356347/free-illustration-image-vintage-marble-abstract-design) | CC0 | warm lamp paper | 2-pulls-the-night-over, 5-everybody-borrows-a-coat, 7-the-trees-pass-the-year-along, one-flower, three-cuttings |
 | `pebble` | [Decorative Paper page 5 Works](https://www.rawpixel.com/image/2356388/free-illustration-image-marble-paper-cc0-gold-patterns-pattern) | CC0 | stones, skin, frost | three-cuttings |
 | `peg1` | [Clothespin (51891894538).jpg](https://commons.wikimedia.org/wiki/File:Clothespin_(51891894538).jpg) | CC0 | wooden peg | **never** |
 | `peg3` | [Clothing Pin Set.jpg](https://commons.wikimedia.org/wiki/File:Clothing_Pin_Set.jpg) | CC0 | coloured pegs | **never** |
 | `peg4` | [Clothpin.jpg](https://commons.wikimedia.org/wiki/File:Clothpin.jpg) | Public domain | dolly peg | **never** |
 | `peg_dolls` | [Jointed Wooden Dolls](https://api.nga.gov/iiif/070dbd52-728b-4aa9-ab94-2418c7b763bb) · Jane Iverson, c. 1936 | CC0 | jointed bodies | **never** |
-| `pinkcloud` | [The Pink Cloud](https://clevelandart.org/art/2020.106) | CC0 | one enormous soft cloud | 5-everybody-borrows-a-coat, one-flower, three-cuttings |
-| `pinkroom` | [Interior with Pink Wallpaper II](https://clevelandart.org/art/1951.65.7) | CC0 | wallpaper with intentions | **never** |
+| `pinkcloud` | [The Pink Cloud](https://clevelandart.org/art/2020.106) | CC0 | one enormous soft cloud | 5-everybody-borrows-a-coat, 7-the-trees-pass-the-year-along, one-flower, three-cuttings |
+| `pinkroom` | [Interior with Pink Wallpaper II](https://clevelandart.org/art/1951.65.7) | CC0 | wallpaper with intentions | 7-the-trees-pass-the-year-along |
 | `pointer` | [Portrait of a Man, Possibly Girolamo Rosati](https://clevelandart.org/art/1950.250) | CC0 | a pointing hand | **never** |
 | `pot_blue` | [Teapot](https://api.nga.gov/iiif/0acae18c-e731-4ac2-9374-1197cbebf3e2) · Edward White, c. 1938 | CC0 | a mother | 1-moon-comes-home |
 | `pot_cottage` | [Teapot](https://api.nga.gov/iiif/be57dcda-85a3-4e98-9c71-91fd317c4c72) · Erwin Schwabe, 1935/1942 | CC0 | a house you can pour | **never** |
 | `profile` | [Anatomie élémentaire du corps humain / par Étienne Rabaud.](https://wellcomecollection.org/works/bfcw29ad) | PDM | anatomical profile | 2-pulls-the-night-over, three-cuttings |
 | `punch` | [Hand Puppet "Punch"](https://api.nga.gov/iiif/d91844d8-10d3-4396-8f53-886779ae1e6f) · William Kerby, c. 1936 | CC0 | a puppet with opinions | **never** |
-| `redblue` | [marbled endpaper](https://www.flickr.com/photos/97947597@N00/49944140257) | PDM | marbled paper, violent | 5-everybody-borrows-a-coat, one-flower, three-cuttings |
+| `redblue` | [marbled endpaper](https://www.flickr.com/photos/97947597@N00/49944140257) | PDM | marbled paper, violent | 5-everybody-borrows-a-coat, 7-the-trees-pass-the-year-along, one-flower, three-cuttings |
 | `room` | [The Dutton Family in the Drawing Room of Sherborne Park, Gloucestershire](https://clevelandart.org/art/2023.122) | CC0 | a card party that notices nothing | high-water |
 | `ruff_lady` | [Portrait of a Woman, probably Aeltje Dircksdr. Pater](https://clevelandart.org/art/1948.137) | CC0 | lace, a sleeve, a hand | 2-pulls-the-night-over, three-cuttings |
 | `saturnia` | [SaturniaWestwood.jpg](https://commons.wikimedia.org/wiki/File:SaturniaWestwood.jpg) | Public domain | moth with eyes | the-visitor |
 | `snuffers` | [Five young women taking snuff. Stipple print after L. Boilly, ca. 1825.](https://wellcomecollection.org/works/pjf5ff5h) | PDM | faces about to sneeze | **never** |
-| `spots` | [Decorative Paper page 25 Poor](https://www.rawpixel.com/image/2356373/free-illustration-image-pattern-abstract-marbled-paper) | CC0 | animal hide | 5-everybody-borrows-a-coat, one-flower |
+| `spots` | [Decorative Paper page 25 Poor](https://www.rawpixel.com/image/2356373/free-illustration-image-pattern-abstract-marbled-paper) | CC0 | animal hide | 5-everybody-borrows-a-coat, 7-the-trees-pass-the-year-along, one-flower |
 | `starmap` | [Astronomy: a star map of the night sky in the northern hemisphere, with the names of th...](https://wellcomecollection.org/works/phqktgbw) | PDM | night, in negative. Worn out | 4-something-big-on-the-line, 5-everybody-borrows-a-coat, 6-be-not-afraid, one-flower |
 | `starmap2` | [Astronomy: a star map of the night sky in the southern hemisphere, with names of the co...](https://wellcomecollection.org/works/pdrty787) | PDM | the other half of the night | **never** |
 | `starquilt` | [Star of Bethlehem Quilt](https://api.nga.gov/iiif/714501f8-78b1-4b43-8100-b1a90efbdad9) · Sylvia Dezon, and Mina Lowry, c. 1940 | CC0 | a pattern that can run | 2-pulls-the-night-over, 5-everybody-borrows-a-coat, three-cuttings |
-| `strawberry` | [Strawberry Thief](https://clevelandart.org/art/1937.696) | CC0 | birds in a hedge | 5-everybody-borrows-a-coat, one-flower, three-cuttings |
+| `strawberry` | [Strawberry Thief](https://clevelandart.org/art/1937.696) | CC0 | birds in a hedge | 5-everybody-borrows-a-coat, 7-the-trees-pass-the-year-along, one-flower, three-cuttings |
 | `swirl` | [Marbling on endpaper](https://www.flickr.com/photos/19364205@N00/50041689952) | PDM | marbling; smoke, sleep | 5-everybody-borrows-a-coat, three-cuttings |
 | `teacup` | [Teacup from Tea Set with Orchids](https://clevelandart.org/art/2022.170.2) | CC0 | small sea | three-cuttings |
 | `teapot` | [Teapot with Birds and Flowers](https://clevelandart.org/art/1964.250) | CC0 | porcelain birds | 2-pulls-the-night-over, three-cuttings |
-| `toile` | [The Four Continents](https://clevelandart.org/art/1929.6) | CC0 | whole continents in red line | 5-everybody-borrows-a-coat |
+| `toile` | [The Four Continents](https://clevelandart.org/art/1929.6) | CC0 | whole continents in red line | 5-everybody-borrows-a-coat, 7-the-trees-pass-the-year-along |
 | `ursa` | [Astrology: constellations, the Great Bear. Coloured engraving.](https://wellcomecollection.org/works/hat2u5qz) | PDM | a bear made of stars | **never** |
 | `w_cornell` | [The Cornell Farm](https://api.nga.gov/iiif/230d8d65-5bec-485e-8db6-95ce06ad2812) · Edward Hicks, 1848 | CC0 | prize animals, big sky, order | counting-cows |
-| `w_equator` | [The Equatorial Jungle](https://api.nga.gov/iiif/c6518c61-98bb-4759-9042-b4bc2ec343ef) · Henri Rousseau, 1909 | CC0 | dense layered leaves, two hiding animals | **never** |
-| `w_farmhouse` | [Farmhouse in Mahantango Valley](https://api.nga.gov/iiif/b1ce4b8d-bb10-4989-a8a5-cc5c27e359b3) · American 19th Century, late 19th century | CC0 | striped hills, a small house | **never** |
+| `w_equator` | [The Equatorial Jungle](https://api.nga.gov/iiif/c6518c61-98bb-4759-9042-b4bc2ec343ef) · Henri Rousseau, 1909 | CC0 | dense layered leaves, two hiding animals | 7-the-trees-pass-the-year-along |
+| `w_farmhouse` | [Farmhouse in Mahantango Valley](https://api.nga.gov/iiif/b1ce4b8d-bb10-4989-a8a5-cc5c27e359b3) · American 19th Century, late 19th century | CC0 | striped hills, a small house | 7-the-trees-pass-the-year-along |
 | `w_greenroom2` | [Interior Scene](https://api.nga.gov/iiif/05a7ce07-b402-40cc-a0c3-a8c89606074a) · American 19th Century, c. 1840 | CC0 | a mother, a boy, a green wall | 6-be-not-afraid, one-flower |
 | `w_monkeys` | [Tropical Forest with Monkeys](https://api.nga.gov/iiif/95f1ff73-c4e9-45d4-ae3a-79837c4926d8) · Henri Rousseau, 1910 | CC0 | leaves in planes, water, watchers | 4-something-big-on-the-line |
 | `w_pantheon` | [Interior of the Pantheon, Rome](https://api.nga.gov/iiif/0584680b-b08b-4186-ab2f-56bd80e4524d) · Giovanni Paolo Panini, c. 1734 | CC0 | an immense round room | 3-the-roof-plays-with-the-cat |

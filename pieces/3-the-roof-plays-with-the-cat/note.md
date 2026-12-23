@@ -11,4 +11,6 @@ The hole in the Pantheon's roof is an eye. Where it looks, its light goes, and t
 
 **What made it work.** One idea with a rule you can work out: the light goes where it looks. The blink is a single violent step in a gentle loop and it reads as a blink because it is that fast. The building was already an eye. It only needed asking.
 
+**Why people smile at it.** It is a game with a rule, and you can work the rule out by the second time round. That joy is this piece's own and none of the grander ones have it.
+
 **Worth stealing.** The play is between two things of absurdly different size, and neither is in charge.

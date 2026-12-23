@@ -21,7 +21,6 @@ Nearly everything so far arrives, peaks at the middle and leaves. Instead:
 - It has already happened when we get there, and it is being tidied up.
 - Nothing arrives. Everything trades places, once round, like a dance.
 - A rhythm: four beats, and something different is wrong on each.
-- One continuous turning with no peak, like a mill.
 - It happens at the edge of the frame. The middle is empty and stays so.
 - Two things on different clocks which meet once per loop.
 - It runs outward forever and never comes back, and still loops. (A pattern with a period can do this. The star quilt does.)
@@ -31,7 +30,6 @@ Nearly everything so far arrives, peaks at the middle and leaves. Instead:
 
 `python -m lab habits` is the living list. Some that are asking for it:
 
-- `w_farmhouse`: a hillside of fields that is already a quilt and doesn't know.
 - `w_equator`: a jungle with two animals in it who are clearly keeping a secret.
 - `pinkroom`: Vuillard's wallpaper is trying to eat the room. Help it.
 - `aurora`: a printed sky with a grid of real light in it.
@@ -39,6 +37,10 @@ Nearly everything so far arrives, peaks at the middle and leaves. Instead:
 - `antiquaries`: five men with lenses, examining. Examining what?
 - `punch`, `peg_dolls`: people who have been waiting in a drawer since 1936.
 - Never even looked for: maps and tide tables, musical scores, anatomical flap-books, seed packets, knitting charts, planispheres, wallpaper sample books, butter moulds, marbled edges, weather diaries, sign-painters' alphabets, theatre models, samplers stitched by children, Shaker gift drawings, Persian and Mughal pages, Japanese fireworks catalogues, medieval margins.
+
+## Games nobody has played yet
+
+A game needs a rule, somebody who wants something, and a reason it never ends. Peekaboo. Keep-away. A staring contest. Copycat, where one of them is a mountain. Hide and seek with a thing far too big to hide. Fetch, thrown by the sea. Grandmother's footsteps. Passing a note in class.
 
 ## Questions
 
@@ -51,6 +53,10 @@ Nearly everything so far arrives, peaks at the middle and leaves. Instead:
 - What if the only thing that moves is the light on a table?
 - Could the paper be the subject, and the picture just its pattern?
 - What does it look like when a landscape forgives someone?
+
+## Been there
+
+- **One continuous turning with no peak, like a mill.** *The Trees Pass the Year Along*. It loops better than anything else here, because if every piece moves up one place, the end is the beginning. It costs you a climax, and the picture has to be rich enough not to need one.
 
 ## Where it seems to be worn out
 

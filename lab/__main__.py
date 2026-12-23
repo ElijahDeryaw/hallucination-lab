@@ -3,7 +3,7 @@
   look for things
     walls                             every work, and where it stands
     habits                            what the lab keeps reaching for, and what it has never touched
-    nga "regex" [n] [class]           search the National Gallery's open collection (sheet in scratch/hunt)
+    nga sheet kind n "regex" ["and"]  search the National Gallery's open collection; kind is any, Painting, ...
     hunt wants.json                   search several archives at once, one numbered sheet per theme
     fetch sheet:number=name ...       bring something from a sheet into the cabinet, with its papers
     grid scan sheet width x0 y0 x1 y1 step zoom     a ruled view of a scan, for tracing
