@@ -30,7 +30,6 @@ Nearly everything so far arrives, peaks at the middle and leaves. Instead:
 
 `python -m lab habits` is the living list. Some that are asking for it:
 
-- `w_equator`: a jungle with two animals in it who are clearly keeping a secret.
 - `pinkroom`: Vuillard's wallpaper is trying to eat the room. Help it.
 - `aurora`: a printed sky with a grid of real light in it.
 - `ursa`: the bear who is only drawn round the stars.
@@ -40,7 +39,7 @@ Nearly everything so far arrives, peaks at the middle and leaves. Instead:
 
 ## Games nobody has played yet
 
-A game needs a rule, somebody who wants something, and a reason it never ends. Peekaboo. Keep-away. A staring contest. Copycat, where one of them is a mountain. Hide and seek with a thing far too big to hide. Fetch, thrown by the sea. Grandmother's footsteps. Passing a note in class.
+A game needs a rule, somebody who wants something, and a reason it never ends. Peekaboo. Keep-away. A staring contest. Copycat, where one of them is a mountain. Hide and seek with a thing far too big to hide. Fetch, thrown by the sea. Passing a note in class.
 
 ## Questions
 
@@ -57,6 +56,8 @@ A game needs a rule, somebody who wants something, and a reason it never ends. P
 ## Been there
 
 - **One continuous turning with no peak, like a mill.** *The Trees Pass the Year Along*. It loops better than anything else here, because if every piece moves up one place, the end is the beginning. It costs you a climax, and the picture has to be rich enough not to need one.
+
+- **Grandmother's footsteps**, in the jungle with two animals in it. A rule supplies its own ending, so games loop naturally. Keep looking for them.
 
 ## Where it seems to be worn out
 

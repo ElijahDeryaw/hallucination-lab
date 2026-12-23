@@ -51,6 +51,12 @@ Everything that does not change between poses belongs outside `frame`. Poses are
 
 **Lay a painting bare by its own colours.** Red minus green takes the wood out of a tree. The sky behind it comes from the surrounding sky, blurred narrowly where there is plenty and very widely where there is none, with grain borrowed from a clean strip.
 
+**When to trust colour and when to trust scissors.** Colour cuts a flat, saturated thing perfectly: a pink petal, a green wall, red wood. It shreds anything with shadows of its own. If the first cut has holes, stop tuning it and trace. A hand-traced petal is slightly faceted, and better for it.
+
+**Fill a gap with what was beside it.** When a thing walks off, mirror the painting next to it into the space, with a soft edge. Blurred fill always shows. Painted leaves never do.
+
+**Turn a head** with a smooth push that is strongest in the middle of the face and nothing at its edge. Lift any leaves in front off first, and put them back after, or they turn too.
+
 **Loose irises.** Paint out the iris, slide it under traced lids, put the lids back on top. An eye that moves two pixels does more than an arm that moves two hundred.
 
 **Bring a stranger in.** Match black level first, then warmth, then sharpness. A sharp cut-out in a soft painting is a sticker. `tone(mult, black, white, gamma, sat)` does the first two.

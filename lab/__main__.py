@@ -12,6 +12,7 @@
     new "a name"                      an empty table, with questions
     make work [script] [--study 0,10,20] [--dump]   render a work beside itself (study: only a sheet in scratch/)
     build [scans|cuts|loops|work]     fetch, cut and render whatever is missing on this machine
+    peek work poses x0 y0 x1 y1 [zoom]              full-size details of chosen poses, side by side
     strip work [every] [cell] [columns]             a finished loop laid out pose by pose
 
   keep things
@@ -45,9 +46,9 @@ def main():
     cmd, rest = sys.argv[1], sys.argv[2:]
     if cmd == "make" and rest:
         make(rest)
-    elif cmd in ("grid", "strip", "hunt", "fetch", "nga") and rest:
+    elif cmd in ("grid", "strip", "peek", "hunt", "fetch", "nga") and rest:
         sys.argv = [cmd, *rest]
-        if cmd in ("grid", "strip"):
+        if cmd in ("grid", "strip", "peek"):
             __import__(f"lab.{cmd}", fromlist=["main"]).main()
         else:
             runpy.run_module(f"lab.{cmd}", run_name="__main__")
