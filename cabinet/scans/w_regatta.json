@@ -1,0 +1,16 @@
+{
+ "source": "nga",
+ "title": "Imaginary Regatta of America's Cup Winners",
+ "creator": "American 19th Century",
+ "date": "1889 or after",
+ "license": "CC0",
+ "thumb": "https://api.nga.gov/iiif/4b024641-a5c8-40ca-89da-1c01ef5c3ea7/full/!600,600/0/default.jpg",
+ "full": "https://api.nga.gov/iiif/4b024641-a5c8-40ca-89da-1c01ef5c3ea7/full/!3600,3600/0/default.jpg",
+ "page": "https://api.nga.gov/iiif/4b024641-a5c8-40ca-89da-1c01ef5c3ea7",
+ "got": "https://api.nga.gov/iiif/4b024641-a5c8-40ca-89da-1c01ef5c3ea7/full/!3600,3600/0/default.jpg",
+ "size": [
+  3600,
+  2006
+ ],
+ "sha": "572b1059df9fbb8c3a95"
+}

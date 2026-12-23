@@ -55,6 +55,12 @@ Everything that does not change between poses belongs outside `frame`. Poses are
 
 **Fill a gap with what was beside it.** When a thing walks off, mirror the painting next to it into the space, with a soft edge. Blurred fill always shows. Painted leaves never do.
 
+**Put something under the ice** (or under water, varnish, a tablecloth) by multiplying it into the paint, never laying it over. Keep a little of it pale, blur it by one pixel, and the painter's own strokes become the surface.
+
+**Measure the background only where nobody is standing.** To lift a crowd off a pale ground, average the bare ground around each figure and leave the figures out of the average. If they are in it, every dark coat comes away with a white edge. Then look for white caps and collars, which will be missing, and trace those.
+
+**Bend perspective before you bend the fish.** If the correct view makes a thing unreadable, the correct view is wrong.
+
 **Turn a head** with a smooth push that is strongest in the middle of the face and nothing at its edge. Lift any leaves in front off first, and put them back after, or they turn too.
 
 **Loose irises.** Paint out the iris, slide it under traced lids, put the lids back on top. An eye that moves two pixels does more than an arm that moves two hundred.
@@ -73,6 +79,8 @@ Everything that does not change between poses belongs outside `frame`. Poses are
 - Pure seeded noise must be seeded per element and not per pose, or it boils.
 - A few pieces at once will exhaust memory. Render one at a time.
 - `lab make` sets the output folder, so scripts are run through it and not directly.
+
+- `lab peek work 0,20 x0 y0 x1 y1 1.5` shows chosen poses at full size. A study is too small to show a missing head.
 
 ## Finding things
 

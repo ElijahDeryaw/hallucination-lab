@@ -12,4 +12,4 @@ def main():
     folder = lab.find(key); sys.path.insert(0, str(folder)); frame = runpy.run_path(str(folder / "piece.py"), run_name="peek")["frame"]
     T = [cv2.resize(frame(int(p))[y0:y1, x0:x1], None, fx=z, fy=z, interpolation=cv2.INTER_CUBIC) for p in poses.split(",")]; cols = min(len(T), 3)
     while len(T) % cols: T.append(np.zeros_like(T[0]))
-    p = lab.SCRATCH / "peek.jpg"; kit.save(np.clip(np.vstack([np.hstack(T[i:i + cols]) for i in range(0, len(T), cols)]), 0, 1), p); print(p)
+    p = lab.SCRATCH / f"peek-{x0}-{y0}.jpg"; kit.save(np.clip(np.vstack([np.hstack(T[i:i + cols]) for i in range(0, len(T), cols)]), 0, 1), p); print(p)

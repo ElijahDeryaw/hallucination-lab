@@ -9,7 +9,6 @@ When you use one up, move it to the bottom with a line about what you found.
 - **Weather with a mind.** Not a face in the clouds. The clouds *deciding*.
 - **Patience.** Something so slow that five seconds is one of its blinks, and you can see it is only just beginning to notice.
 - **Number.** Not one enormous thing but four thousand small ones agreeing.
-- **Depth.** The surface of the painting turns out to be the surface of something.
 - **Hospitality.** The house is glad. How does a house show that?
 - **An absence with a shape.** Everybody has left room for it.
 - **The very small, treated as royalty.**
@@ -58,6 +57,8 @@ A game needs a rule, somebody who wants something, and a reason it never ends. P
 - **One continuous turning with no peak, like a mill.** *The Trees Pass the Year Along*. It loops better than anything else here, because if every piece moves up one place, the end is the beginning. It costs you a climax, and the picture has to be rich enough not to need one.
 
 - **Grandmother's footsteps**, in the jungle with two animals in it. A rule supplies its own ending, so games loop naturally. Keep looking for them.
+
+- **Depth**, under the skaters in *The Town on the Fishbowl*. The surprise was not the fish, it was that nobody minds. A crowd that doesn't notice is worth more than a crowd that points.
 
 ## Where it seems to be worn out
 

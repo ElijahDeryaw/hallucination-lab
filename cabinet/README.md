@@ -73,10 +73,13 @@ What the world gave us. All of it is public domain or CC0, and each scan keeps a
 | `w_equator` | [The Equatorial Jungle](https://api.nga.gov/iiif/c6518c61-98bb-4759-9042-b4bc2ec343ef) · Henri Rousseau, 1909 | CC0 | dense layered leaves, two hiding animals | 7-the-trees-pass-the-year-along, 8-grandmother-s-footsteps |
 | `w_farmhouse` | [Farmhouse in Mahantango Valley](https://api.nga.gov/iiif/b1ce4b8d-bb10-4989-a8a5-cc5c27e359b3) · American 19th Century, late 19th century | CC0 | striped hills, a small house | 7-the-trees-pass-the-year-along |
 | `w_greenroom2` | [Interior Scene](https://api.nga.gov/iiif/05a7ce07-b402-40cc-a0c3-a8c89606074a) · American 19th Century, c. 1840 | CC0 | a mother, a boy, a green wall | 6-be-not-afraid, one-flower |
+| `w_ice` | [A Scene on the Ice](https://api.nga.gov/iiif/af3e7276-2f9f-47ab-92dd-4a79b4aa9178) · Hendrick Avercamp, c. 1625 | CC0 | a whole town on a sheet of nothing | 9-the-town-on-the-fishbowl |
 | `w_monkeys` | [Tropical Forest with Monkeys](https://api.nga.gov/iiif/95f1ff73-c4e9-45d4-ae3a-79837c4926d8) · Henri Rousseau, 1910 | CC0 | leaves in planes, water, watchers | 4-something-big-on-the-line |
 | `w_pantheon` | [Interior of the Pantheon, Rome](https://api.nga.gov/iiif/0584680b-b08b-4186-ab2f-56bd80e4524d) · Giovanni Paolo Panini, c. 1734 | CC0 | an immense round room | 3-the-roof-plays-with-the-cat |
 | `w_parlor` | [The Sargent Family](https://api.nga.gov/iiif/301b42c0-6653-4668-80d4-37a20690a22b) · American 19th Century, 1800 | CC0 | wallpaper, patterned floor, a doorway | 1-moon-comes-home, 4-something-big-on-the-line, everything-inside |
 | `w_peace` | [Peaceable Kingdom](https://api.nga.gov/iiif/d74e4c52-044a-48e7-a549-1f2d95d311b4) · Edward Hicks, c. 1834 | CC0 | animals at rest, all looking at you | 3-the-roof-plays-with-the-cat, 5-everybody-borrows-a-coat |
+| `w_regatta` | [Imaginary Regatta of America's Cup Winners](https://api.nga.gov/iiif/4b024641-a5c8-40ca-89da-1c01ef5c3ea7) · American 19th Century, 1889 or after | CC0 | sails like folded paper, green sea | **never** |
 | `w_theater` | [French Theater](https://api.nga.gov/iiif/38656470-8149-4393-9993-2bb2711e395c) · Honoré Daumier, c. 1856 | CC0 | dark heads, one bright stage | the-good-part |
+| `w_toole` | [Skating Scene](https://api.nga.gov/iiif/acf6fb2a-7774-49a5-9b9b-05740a8191fe) · John Toole, c. 1835 | CC0 | a fight on skates; blue mountains | **never** |
 | `w_village` | [Twenty-two Houses and a Church](https://api.nga.gov/iiif/f9d3790e-fa1e-4e99-9d65-613e887afd05) · American 19th Century, mid 19th century | CC0 | many windows, winding road | 1-moon-comes-home, 2-pulls-the-night-over |
 <!-- /scans -->

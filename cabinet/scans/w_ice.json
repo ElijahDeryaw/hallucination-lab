@@ -1,0 +1,16 @@
+{
+ "source": "nga",
+ "title": "A Scene on the Ice",
+ "creator": "Hendrick Avercamp",
+ "date": "c. 1625",
+ "license": "CC0",
+ "thumb": "https://api.nga.gov/iiif/af3e7276-2f9f-47ab-92dd-4a79b4aa9178/full/!600,600/0/default.jpg",
+ "full": "https://api.nga.gov/iiif/af3e7276-2f9f-47ab-92dd-4a79b4aa9178/full/!3600,3600/0/default.jpg",
+ "page": "https://api.nga.gov/iiif/af3e7276-2f9f-47ab-92dd-4a79b4aa9178",
+ "got": "https://api.nga.gov/iiif/af3e7276-2f9f-47ab-92dd-4a79b4aa9178/full/!3600,3600/0/default.jpg",
+ "size": [
+  3600,
+  1827
+ ],
+ "sha": "60efc5ae2dba1a66a723"
+}

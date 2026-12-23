@@ -1,0 +1,16 @@
+{
+ "source": "nga",
+ "title": "Skating Scene",
+ "creator": "John Toole",
+ "date": "c. 1835",
+ "license": "CC0",
+ "thumb": "https://api.nga.gov/iiif/acf6fb2a-7774-49a5-9b9b-05740a8191fe/full/!600,600/0/default.jpg",
+ "full": "https://api.nga.gov/iiif/acf6fb2a-7774-49a5-9b9b-05740a8191fe/full/!3600,3600/0/default.jpg",
+ "page": "https://api.nga.gov/iiif/acf6fb2a-7774-49a5-9b9b-05740a8191fe",
+ "got": "https://api.nga.gov/iiif/acf6fb2a-7774-49a5-9b9b-05740a8191fe/full/!3600,3600/0/default.jpg",
+ "size": [
+  3600,
+  2859
+ ],
+ "sha": "dadf380d05507f7542f6"
+}
